@@ -230,11 +230,13 @@
         open ? "Open navigation menu" : "Close navigation menu",
       );
       nav.classList.toggle("hidden", open);
+      nav.classList.toggle("flex", !open);
       nav.classList.toggle("absolute", !open);
       nav.classList.toggle("left-0", !open);
       nav.classList.toggle("right-0", !open);
       nav.classList.toggle("top-full", !open);
       nav.classList.toggle("flex-col", !open);
+      nav.classList.toggle("items-start", !open);
       nav.classList.toggle("bg-white", !open);
       nav.classList.toggle("p-5", !open);
       nav.classList.toggle("shadow-lg", !open);
