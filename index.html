@@ -1,0 +1,395 @@
+<!doctype html>
+<html lang="en" class="scroll-smooth">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta
+      name="description"
+      content="Prodesk IT digital marketing wing: web development, technical SEO, and performance marketing."
+    />
+    <title>Prodesk IT | Digital Marketing &amp; Engineering Services</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+      tailwind.config = {
+        darkMode: "class",
+        theme: { extend: { colors: { accent: "#ffcd68" } } },
+      };
+    </script>
+  </head>
+  <body
+    class="bg-white text-neutral-950 antialiased dark:bg-neutral-950 dark:text-white"
+  >
+    <a
+      href="#main-content"
+      class="sr-only focus:not-sr-only focus:fixed focus:left-4 focus:top-4 focus:z-[60] focus:rounded-lg focus:bg-accent focus:px-4 focus:py-3 focus:font-bold"
+      >Skip to main content</a
+    >
+    <header
+      class="sticky top-0 z-50 border-b border-black/10 bg-white/75 shadow-sm backdrop-blur-xl dark:border-white/10 dark:bg-neutral-950/75"
+    >
+      <div
+        class="mx-auto flex min-h-[76px] w-[92%] max-w-6xl items-center justify-between gap-4"
+      >
+        <a
+          href="#home"
+          class="flex items-center gap-3"
+          aria-label="Prodesk IT home"
+          ><span
+            class="rounded-xl border border-black/10 bg-white p-1 dark:border-white/10"
+            ><img src="assets/Logo.webp" alt="" width="40" height="40" /></span
+          ><span class="flex flex-col leading-tight"
+            ><strong class="text-[1.05rem] tracking-wider">PRODESK</strong
+            ><small class="text-xs text-neutral-600 dark:text-neutral-300"
+              >IT &amp; Digital Wing</small
+            ></span
+          ></a
+        >
+        <div class="flex items-center gap-4">
+          <nav
+            id="primary-nav"
+            class="hidden items-center gap-7 md:flex"
+            aria-label="Primary Navigation"
+          >
+            <a href="#home" class="font-semibold hover:text-amber-700">Home</a
+            ><a href="#about" class="font-semibold hover:text-amber-700"
+              >About</a
+            ><a href="#services" class="font-semibold hover:text-amber-700"
+              >Services</a
+            ><a href="#contact" class="font-semibold hover:text-amber-700"
+              >Contact</a
+            >
+          </nav>
+          <button
+            id="theme-toggle"
+            type="button"
+            aria-label="Toggle dark mode"
+            aria-pressed="false"
+            class="rounded-full border border-black/10 bg-neutral-100 px-3 py-2 text-sm font-semibold dark:border-white/10 dark:bg-neutral-900"
+          >
+            ☾ <span class="hidden sm:inline">Dark Mode</span></button
+          ><button
+            id="menu-toggle"
+            type="button"
+            aria-label="Open navigation menu"
+            aria-expanded="false"
+            aria-controls="primary-nav"
+            class="flex h-10 w-10 flex-col justify-center gap-1.5 rounded-lg border border-black/10 p-2 md:hidden dark:border-white/10"
+          >
+            <span class="h-0.5 w-full bg-current"></span
+            ><span class="h-0.5 w-full bg-current"></span
+            ><span class="h-0.5 w-full bg-current"></span>
+          </button>
+        </div>
+      </div>
+    </header>
+    <main id="main-content">
+      <section id="home" class="py-16 sm:py-20">
+        <div
+          class="mx-auto grid w-[92%] max-w-6xl items-center gap-12 lg:grid-cols-[1.1fr_.9fr]"
+        >
+          <div>
+            <h1
+              class="max-w-2xl text-4xl font-extrabold leading-tight tracking-tight sm:text-6xl"
+            >
+              We Build
+              <span class="text-[#ffcd68]">Digital Experiences</span>
+              That Drive Growth.
+            </h1>
+            <p
+              class="mt-6 max-w-xl text-lg leading-8 text-neutral-600 dark:text-neutral-300"
+            >
+              We combine strategic design, reliable technology, and measurable
+              marketing to help ambitious businesses attract customers, build
+              credibility, and achieve sustainable growth.
+            </p>
+            <div class="mt-8 flex flex-wrap gap-4">
+              <a
+                href="#contact"
+                class="rounded-lg bg-accent px-7 py-3.5 font-bold shadow-sm transition hover:-translate-y-0.5 hover:bg-amber-400"
+                >Get Started</a
+              ><a
+                href="#services"
+                class="rounded-lg border-2 border-black/10 px-7 py-3.5 font-bold transition hover:-translate-y-0.5 hover:border-accent dark:border-white/10"
+                >Explore Services</a
+              >
+            </div>
+          </div>
+          <div
+            class="overflow-hidden rounded-2xl border-2 border-black/10 bg-neutral-100 shadow-xl dark:border-white/10"
+          >
+            <img
+              src="assets/Web_development.avif"
+              alt="Prodesk IT engineers analyzing web performance and code"
+              width="500"
+              height="333"
+              fetchpriority="high"
+              class="aspect-[3/2] w-full object-cover"
+            />
+          </div>
+        </div>
+      </section>
+      <section
+        id="about"
+        class="border-y border-black/10 bg-neutral-50 py-16 dark:border-white/10 dark:bg-neutral-900"
+      >
+        <div
+          class="mx-auto grid w-[92%] max-w-6xl items-center gap-12 lg:grid-cols-[.85fr_1.15fr]"
+        >
+          <div
+            class="overflow-hidden rounded-2xl border border-black/10 shadow-lg dark:border-white/10"
+          >
+            <img
+              src="assets/Seo2.avif"
+              alt="Sprint planning board showing digital growth roadmap and tasks"
+              width="687"
+              height="1031"
+              loading="lazy"
+              class="aspect-[4/5] w-full object-cover"
+            />
+          </div>
+          <div>
+            <span
+              class="mb-3 inline-block rounded bg-accent px-2.5 py-1 text-xs font-extrabold uppercase tracking-widest"
+              >A little about us</span
+            >
+            <h2 class="text-3xl font-extrabold leading-tight sm:text-4xl">
+              Strategic thinking. Technical excellence.
+            </h2>
+            <p class="mt-4 text-neutral-600 dark:text-neutral-300">
+              We help businesses turn complex digital challenges into clear,
+              effective solutions. Every website and campaign is shaped around
+              your objectives, your audience, and the results that matter most.
+            </p>
+            <ul class="mt-5 list-disc space-y-2 pl-5">
+              <li>Clear websites that are easy for people to use</li>
+              <li>Fast experiences that work beautifully on every screen</li>
+              <li>Marketing decisions guided by real customer behavior</li>
+            </ul>
+          </div>
+        </div>
+      </section>
+      <section id="services" class="py-20">
+        <div class="mx-auto w-[92%] max-w-6xl">
+          <div class="mx-auto mb-12 max-w-2xl text-center">
+            <span
+              class="mb-3 inline-block rounded bg-accent px-2.5 py-1 text-xs font-extrabold uppercase tracking-widest"
+              >How we can help</span
+            >
+            <h2 class="text-3xl font-extrabold sm:text-4xl">
+              The right support for your next step
+            </h2>
+            <p class="mt-4 text-neutral-600 dark:text-neutral-300">
+              Whether you are starting fresh or ready for a refresh, we can help
+              you create a stronger, more confident digital presence.
+            </p>
+          </div>
+          <div class="grid gap-8 md:grid-cols-3">
+            <article
+              class="overflow-hidden rounded-2xl border border-black/10 bg-white shadow-lg transition hover:-translate-y-2 hover:border-accent dark:border-white/10 dark:bg-neutral-900"
+            >
+              <img
+                src="assets/Seo1.avif"
+                alt="Search Engine Optimization letter blocks representing technical SEO"
+                width="1074"
+                height="806"
+                loading="lazy"
+                class="aspect-[4/3] w-full object-cover"
+              />
+              <div class="flex min-h-64 flex-col p-6">
+                <span
+                  class="mb-3 self-start rounded-full bg-accent px-2.5 py-1 text-xs font-bold"
+                  >Be found</span
+                >
+                <h3 class="text-xl font-bold">Search that makes sense</h3>
+                <p class="mt-2 flex-1 text-neutral-600 dark:text-neutral-300">
+                  We tidy up the technical details and shape content around the
+                  questions your customers are already asking.
+                </p>
+                <a
+                  href="#contact"
+                  class="mt-4 self-start border-b-2 border-accent font-bold"
+                  >Request SEO Audit →</a
+                >
+              </div>
+            </article>
+            <article
+              class="overflow-hidden rounded-2xl border border-black/10 bg-white shadow-lg transition hover:-translate-y-2 hover:border-accent dark:border-white/10 dark:bg-neutral-900"
+            >
+              <img
+                src="assets/Web_development.avif"
+                alt="Dual laptops displaying clean frontend code and analytics"
+                width="500"
+                height="333"
+                loading="lazy"
+                class="aspect-[4/3] w-full object-cover"
+              />
+              <div class="flex min-h-64 flex-col p-6">
+                <span
+                  class="mb-3 self-start rounded-full bg-accent px-2.5 py-1 text-xs font-bold"
+                  >Build better</span
+                >
+                <h3 class="text-xl font-bold">Websites people enjoy using</h3>
+                <p class="mt-2 flex-1 text-neutral-600 dark:text-neutral-300">
+                  From a focused landing page to a complete website, we build
+                  fast, flexible experiences that are simple to manage.
+                </p>
+                <a
+                  href="#contact"
+                  class="mt-4 self-start border-b-2 border-accent font-bold"
+                  >Start a Build →</a
+                >
+              </div>
+            </article>
+            <article
+              class="overflow-hidden rounded-2xl border border-black/10 bg-white shadow-lg transition hover:-translate-y-2 hover:border-accent dark:border-white/10 dark:bg-neutral-900"
+            >
+              <img
+                src="assets/Digital_marketing.avif"
+                alt="3D social media and digital marketing icons emerging from a laptop"
+                width="784"
+                height="941"
+                loading="lazy"
+                class="aspect-[4/3] w-full object-cover"
+              />
+              <div class="flex min-h-64 flex-col p-6">
+                <span
+                  class="mb-3 self-start rounded-full bg-accent px-2.5 py-1 text-xs font-bold"
+                  >Grow steadily</span
+                >
+                <h3 class="text-xl font-bold">Marketing with a purpose</h3>
+                <p class="mt-2 flex-1 text-neutral-600 dark:text-neutral-300">
+                  We help you find the right message, reach the right audience,
+                  and learn what is working without wasting your budget.
+                </p>
+                <a
+                  href="#contact"
+                  class="mt-4 self-start border-b-2 border-accent font-bold"
+                  >Launch Campaign →</a
+                >
+              </div>
+            </article>
+          </div>
+        </div>
+      </section>
+      <section id="contact" class="pb-20">
+        <div
+          class="mx-auto grid w-[92%] max-w-6xl gap-10 rounded-3xl border border-black/10 bg-neutral-50 p-7 dark:border-white/10 dark:bg-neutral-900 sm:p-11 lg:grid-cols-2"
+        >
+          <div>
+            <span
+              class="mb-3 inline-block rounded bg-accent px-2.5 py-1 text-xs font-extrabold uppercase tracking-widest"
+              >Have a project in mind?</span
+            >
+            <h2 class="text-3xl font-extrabold sm:text-4xl">
+              Let’s make something useful.
+            </h2>
+            <p class="mt-4 text-neutral-600 dark:text-neutral-300">
+              Share a few details about what you are working on. We’ll get back
+              to you within one business day with a thoughtful next step.
+            </p>
+          </div>
+          <form id="contact-form" class="space-y-4">
+            <div>
+              <label for="contact-name" class="mb-1 block text-sm font-bold"
+                >Full Name</label
+              ><input
+                id="contact-name"
+                name="name"
+                type="text"
+                required
+                class="w-full rounded-lg border border-black/10 bg-white px-4 py-3 dark:border-white/10 dark:bg-neutral-950"
+              />
+            </div>
+            <div>
+              <label for="contact-email" class="mb-1 block text-sm font-bold"
+                >Work Email</label
+              ><input
+                id="contact-email"
+                name="email"
+                type="email"
+                required
+                class="w-full rounded-lg border border-black/10 bg-white px-4 py-3 dark:border-white/10 dark:bg-neutral-950"
+              />
+            </div>
+            <div>
+              <label for="contact-service" class="mb-1 block text-sm font-bold"
+                >Primary Focus</label
+              ><select
+                id="contact-service"
+                name="service"
+                class="w-full rounded-lg border border-black/10 bg-white px-4 py-3 dark:border-white/10 dark:bg-neutral-950"
+              >
+                <option>Search visibility</option>
+                <option>Website design or development</option>
+                <option>Marketing strategy</option>
+              </select>
+            </div>
+            <button
+              class="w-full rounded-lg bg-accent px-7 py-3.5 font-bold hover:bg-amber-400"
+              type="submit"
+            >
+              Send an enquiry
+            </button>
+            <p
+              id="form-feedback"
+              class="text-sm font-semibold"
+              role="status"
+              aria-live="polite"
+            ></p>
+          </form>
+        </div>
+      </section>
+    </main>
+    <footer
+      class="border-t border-black/10 bg-neutral-50 py-9 dark:border-white/10 dark:bg-neutral-900"
+    >
+      <div class="mx-auto w-[92%] max-w-6xl">
+        <span class="font-extrabold tracking-widest">PRODESK IT</span>
+        <p class="mt-1 text-sm text-neutral-600 dark:text-neutral-300">
+          © 2026 Prodesk IT. All rights reserved.
+        </p>
+      </div>
+    </footer>
+    <script>
+      const root = document.documentElement,
+        theme = document.getElementById("theme-toggle");
+      theme.addEventListener("click", () => {
+        const dark = root.classList.toggle("dark");
+        theme.setAttribute("aria-pressed", dark);
+        theme.firstChild.textContent = dark ? "☀ " : "☾ ";
+      });
+      const menu = document.getElementById("menu-toggle"),
+        nav = document.getElementById("primary-nav");
+      menu.addEventListener("click", () => {
+        const open = menu.getAttribute("aria-expanded") === "true";
+        menu.setAttribute("aria-expanded", !open);
+        menu.setAttribute(
+          "aria-label",
+          open ? "Open navigation menu" : "Close navigation menu",
+        );
+        nav.classList.toggle("hidden", open);
+        nav.classList.toggle("absolute", !open);
+        nav.classList.toggle("left-0", !open);
+        nav.classList.toggle("right-0", !open);
+        nav.classList.toggle("top-full", !open);
+        nav.classList.toggle("flex-col", !open);
+        nav.classList.toggle("bg-white", !open);
+        nav.classList.toggle("p-5", !open);
+        nav.classList.toggle("shadow-lg", !open);
+      });
+      document.querySelectorAll("#primary-nav a").forEach((a) =>
+        a.addEventListener("click", () => {
+          if (innerWidth < 768) menu.click();
+        }),
+      );
+      document
+        .getElementById("contact-form")
+        .addEventListener("submit", (e) => {
+          e.preventDefault();
+          document.getElementById("form-feedback").textContent =
+            "Thanks — we will be in touch within one business day.";
+          e.target.reset();
+        });
+    </script>
+  </body>
+</html>
