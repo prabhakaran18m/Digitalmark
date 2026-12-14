@@ -21,7 +21,7 @@
     class="sr-only focus:not-sr-only focus:fixed focus:left-4 focus:top-4 focus:z-[60] focus:rounded-lg focus:bg-accent focus:px-4 focus:py-3 focus:font-bold">Skip
     to main content</a>
   <header
-    class="sticky top-0 z-50 border-b border-black/10 bg-white/75 shadow-sm backdrop-blur-xl dark:border-white/10 dark:bg-neutral-950/75">
+    class="relative sticky top-0 z-50 border-b border-black/10 bg-white/75 shadow-sm backdrop-blur-xl dark:border-white/10 dark:bg-neutral-950/75">
     <div class="mx-auto flex min-h-[76px] w-[92%] max-w-6xl items-center justify-between gap-4">
       <a href="#home" class="flex items-center gap-3" aria-label="Prodesk IT home"><span
           class="rounded-xl border border-black/10 bg-white p-1 dark:border-white/10"><img src="assets/Logo.webp" alt=""
@@ -29,17 +29,17 @@
             class="text-[1.05rem] tracking-wider">PRODESK</strong><small
             class="text-xs text-neutral-600 dark:text-neutral-300">IT &amp; Digital Wing</small></span></a>
       <div class="flex items-center gap-4">
-        <nav id="primary-nav" class="hidden items-center gap-7 md:flex" aria-label="Primary Navigation">
-          <a href="#home" class="font-semibold hover:text-amber-700">Home</a><a href="#about"
-            class="font-semibold hover:text-amber-700">About</a><a href="#services"
-            class="font-semibold hover:text-amber-700">Services</a><a href="#contact"
-            class="font-semibold hover:text-amber-700">Contact</a>
+        <nav id="primary-nav" class="hidden items-center gap-7 text-neutral-950 dark:text-white md:flex max-md:absolute max-md:inset-x-0 max-md:top-full max-md:z-50 max-md:flex-col max-md:items-start max-md:gap-4 max-md:bg-white max-md:p-5 max-md:shadow-lg max-md:dark:bg-neutral-950" aria-label="Primary Navigation">
+          <a href="#home" class="font-semibold text-neutral-950 hover:text-amber-700 dark:text-white">Home</a><a href="#about"
+            class="font-semibold text-neutral-950 hover:text-amber-700 dark:text-white">About</a><a href="#services"
+            class="font-semibold text-neutral-950 hover:text-amber-700 dark:text-white">Services</a><a href="#contact"
+            class="font-semibold text-neutral-950 hover:text-amber-700 dark:text-white">Contact</a>
         </nav>
         <button id="theme-toggle" type="button" aria-label="Toggle dark mode" aria-pressed="false"
           class="rounded-full border border-black/10 bg-neutral-100 px-3 py-2 text-sm font-semibold dark:border-white/10 dark:bg-neutral-900">
           ☾ <span class="hidden sm:inline">Dark Mode</span></button><button id="menu-toggle" type="button"
           aria-label="Open navigation menu" aria-expanded="false" aria-controls="primary-nav"
-          class="flex h-10 w-10 flex-col justify-center gap-1.5 rounded-lg border border-black/10 p-2 md:hidden dark:border-white/10">
+          class="flex h-10 w-10 flex-col justify-center gap-1.5 rounded-lg border border-black/10 bg-white/80 p-2 text-neutral-950 md:hidden dark:border-white/20 dark:bg-neutral-900 dark:text-white">
           <span class="h-0.5 w-full bg-current"></span><span class="h-0.5 w-full bg-current"></span><span
             class="h-0.5 w-full bg-current"></span>
         </button>
@@ -231,15 +231,6 @@
       );
       nav.classList.toggle("hidden", open);
       nav.classList.toggle("flex", !open);
-      nav.classList.toggle("absolute", !open);
-      nav.classList.toggle("left-0", !open);
-      nav.classList.toggle("right-0", !open);
-      nav.classList.toggle("top-full", !open);
-      nav.classList.toggle("flex-col", !open);
-      nav.classList.toggle("items-start", !open);
-      nav.classList.toggle("bg-white", !open);
-      nav.classList.toggle("p-5", !open);
-      nav.classList.toggle("shadow-lg", !open);
     });
     document.querySelectorAll("#primary-nav a").forEach((a) =>
       a.addEventListener("click", () => {
